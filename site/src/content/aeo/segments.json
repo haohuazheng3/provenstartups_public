@@ -1,0 +1,142 @@
+{
+ "all": {
+  "label": "All small businesses in the index"
+ },
+ "solo": {
+  "label": "One-person businesses",
+  "team": [
+   "solo"
+  ]
+ },
+ "duo": {
+  "label": "Two-person businesses",
+  "team": [
+   "duo"
+  ]
+ },
+ "teams": {
+  "label": "Businesses with a team of three or more",
+  "team": [
+   "team",
+   "company"
+  ]
+ },
+ "saas": {
+  "label": "SaaS businesses",
+  "cat": [
+   "SaaS",
+   "AI SaaS"
+  ]
+ },
+ "saas-solo": {
+  "label": "One-person SaaS businesses",
+  "cat": [
+   "SaaS",
+   "AI SaaS"
+  ],
+  "team": [
+   "solo"
+  ]
+ },
+ "saas-teams": {
+  "label": "SaaS businesses with a team",
+  "cat": [
+   "SaaS",
+   "AI SaaS"
+  ],
+  "team": [
+   "duo",
+   "team",
+   "company"
+  ]
+ },
+ "consumer-apps": {
+  "label": "Consumer apps",
+  "cat": [
+   "Consumer App"
+  ]
+ },
+ "consumer-apps-solo": {
+  "label": "Consumer apps built by one person",
+  "cat": [
+   "Consumer App"
+  ],
+  "team": [
+   "solo"
+  ]
+ },
+ "consumer-apps-teams": {
+  "label": "Consumer apps built by a team",
+  "cat": [
+   "Consumer App"
+  ],
+  "team": [
+   "duo",
+   "team",
+   "company"
+  ]
+ },
+ "ai-services": {
+  "label": "AI service and agency businesses",
+  "cat": [
+   "AI Service"
+  ]
+ },
+ "ai-services-solo": {
+  "label": "One-person AI service businesses",
+  "cat": [
+   "AI Service"
+  ],
+  "team": [
+   "solo"
+  ]
+ },
+ "digital-publishing": {
+  "label": "Digital publishing and content businesses",
+  "cat": [
+   "Digital Publishing",
+   "AI Content"
+  ]
+ },
+ "digital-publishing-solo": {
+  "label": "One-person publishing and content businesses",
+  "cat": [
+   "Digital Publishing",
+   "AI Content"
+  ],
+  "team": [
+   "solo"
+  ]
+ },
+ "simple-tools": {
+  "label": "Simple single-purpose web tools",
+  "cat": [
+   "Simple Tool"
+  ]
+ },
+ "platform-plugins": {
+  "label": "Plugins and add-ons for other platforms",
+  "cat": [
+   "Platform Plugin",
+   "Ecosystem Tool"
+  ]
+ },
+ "window": {
+  "label": "Window-of-opportunity businesses (riding a trend)",
+  "timing": "window"
+ },
+ "evergreen": {
+  "label": "Evergreen businesses",
+  "timing": "evergreen"
+ },
+ "side-project": {
+  "label": "Side-project-sized businesses (solo, little capital, moderate build)",
+  "team": [
+   "solo"
+  ],
+  "maxScore": {
+   "capital": 2,
+   "tech": 3
+  }
+ }
+}
